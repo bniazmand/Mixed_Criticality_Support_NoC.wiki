@@ -15,32 +15,16 @@
             <th>Routers with Bypass</th>
          </tr>
          <tr>
-            <td rowspan = "2">Isolation Guarantee</td>
-            <td>Row 1 Cell 2</td>
-            <td>Row 1 Cell 3</td>
+            <td>Isolation Guarantee</td>
          </tr>
          <tr>
-            <td rowspan = "2">Avg. Connectivity (in scenario)</td>
-            <td>Row 1 Cell 2</td>
-            <td>Row 1 Cell 3</td>
+            <td>Avg. Connectivity (in scenario)</td>
          </tr>
          <tr>
-            <td rowspan = "2">Avg. Latency (clk cycles)</td>
-            <td>Row 1 Cell 2</td>
-            <td>Row 1 Cell 3</td>
+            <td>Avg. Latency (clk cycles)</td>
          </tr>
          <tr>
-            <td rowspan = "2">Avg. Throughput (Mb/s)</td>
-            <td>Row 1 Cell 2</td>
-            <td>Row 1 Cell 3</td>
-         </tr>
-
-         <tr>
-            <td>Row 2 Cell 2</td>
-            <td>Row 2 Cell 3</td>
-         </tr>
-         <tr>
-            <td colspan = "3">Row 3 Cell 1</td>
+            <td>Avg. Throughput (Mb/s)</td>
          </tr>
       </table>
    </body>
