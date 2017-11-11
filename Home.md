@@ -1,8 +1,8 @@
-{|
-    | Cell 1, row 1
-    | Cell 2, row 1
-    |-
-    | Cell 1, row 2
-    | Cell 2, row 2
-    | Cell 3, row 2
-    |}
+[[Table:president]]
+||
+| Name
+| Bill Clinton
+||
+| Musical instrument
+| saxophone
+||
