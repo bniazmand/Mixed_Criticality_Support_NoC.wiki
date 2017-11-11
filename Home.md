@@ -32,9 +32,19 @@
          </tr>
          <tr>
             <td>Avg. Latency (clk cycles)</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
          </tr>
          <tr>
             <td>Avg. Throughput (Mb/s)</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
          </tr>
       </table>
    </body>
