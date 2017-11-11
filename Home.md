@@ -2,7 +2,6 @@
 <html>
 
    <head>
-      <title>HTML Table Colspan/Rowspan</title>
    </head>
 	
    <body>
