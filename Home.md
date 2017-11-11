@@ -1,25 +1,13 @@
-<table id="table1">
-  <tr>
-    <th>title1</th>
-    <th>title2</th>
-    <th>title3</th>
-  </tr>
-  <tr>
-    <td id="nested">
-      <table id="table2">
-        <tr>
-          <td>cell1</td>
-          <td>cell2</td>
-          <td>cell3</td>
-        </tr>
-      </table>
-    </td>
-    <td>cell2</td>
-    <td>cell3</td>
-  </tr>
-  <tr>
-    <td>cell4</td>
-    <td>cell5</td>
-    <td>cell6</td>
-  </tr>
-</table>
+<TABLE BORDER>
+     <TR>
+         <TD>Item 1</TD>
+         <TD>Item 1</TD>
+         <TD COLSPAN=2>Item 2</TD>
+    </TR>
+    <TR>
+         <TD>Item 3</TD>
+         <TD>Item 3</TD>
+         <TD>Item 4</TD>
+         <TD>Item 5</TD>
+    </TR>
+</TABLE>
