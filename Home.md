@@ -15,8 +15,8 @@
             <th>Routers with Bypass</th>
          </tr>
          <tr>
-            <td><center> Isolation Guarantee </center></td>
-            <td><center> - </center></td>
+            <td>Isolation Guarantee</td>
+            <td>-</td>
             <td>+</td>
             <td>+</td>
             <td>+</td>
@@ -24,6 +24,10 @@
          </tr>
          <tr>
             <td>Avg. Connectivity (in scenario)</td>
+            <td>? Adaptive</td>
+            <td>? Adaptive</td>
+            <td>10.21 Adaptive</td>
+
          </tr>
          <tr>
             <td>Avg. Latency (clk cycles)</td>
