@@ -29,7 +29,6 @@
             <td>10.21 Adaptive</td>
             <td>-</td>
             <td>-</td>
-
          </tr>
          <tr>
             <td>Avg. Latency (clk cycles)</td>
