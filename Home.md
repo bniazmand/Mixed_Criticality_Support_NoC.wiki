@@ -10,7 +10,7 @@
             <th> </th>
             <th>Baseline LBDR</th>
             <th>LBDR - Separate Regions</th>
-            <th rowspan = "2">Extended LBDR (20 routing bits)</th>
+            <th>Extended LBDR (20 routing bits)</th>
             <th>Routing Table</th>
             <th>Routers with Bypass</th>
          </tr>
@@ -18,7 +18,7 @@
             <td>Isolation Guarantee</td>
             <td>-</td>
             <td>+</td>
-            <td>+</td>
+            <td colspan="2">+</td>
             <td>+</td>
             <td>+</td>
          </tr>
