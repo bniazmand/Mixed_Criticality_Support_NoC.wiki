@@ -20,6 +20,22 @@
             <td>Row 1 Cell 3</td>
          </tr>
          <tr>
+            <td rowspan = "2">Avg. Connectivity (in scenario)</td>
+            <td>Row 1 Cell 2</td>
+            <td>Row 1 Cell 3</td>
+         </tr>
+         <tr>
+            <td rowspan = "2">Avg. Latency (clk cycles)</td>
+            <td>Row 1 Cell 2</td>
+            <td>Row 1 Cell 3</td>
+         </tr>
+         <tr>
+            <td rowspan = "2">Avg. Throughput (Mb/s)</td>
+            <td>Row 1 Cell 2</td>
+            <td>Row 1 Cell 3</td>
+         </tr>
+
+         <tr>
             <td>Row 2 Cell 2</td>
             <td>Row 2 Cell 3</td>
          </tr>
