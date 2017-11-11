@@ -16,6 +16,11 @@
          </tr>
          <tr>
             <td>Isolation Guarantee</td>
+            <td>-</td>
+            <td>+</td>
+            <td>+</td>
+            <td>+</td>
+            <td>+</td>
          </tr>
          <tr>
             <td>Avg. Connectivity (in scenario)</td>
