@@ -18,7 +18,7 @@
             <td>Isolation Guarantee</td>
             <td>-</td>
             <td>+</td>
-            <td colspan="2">+</td>
+            <td>+</td>
             <td>+</td>
             <td>+</td>
          </tr>
