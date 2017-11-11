@@ -1,3 +1,11 @@
+<!DOCTYPE html>
+<html>
+
+   <head>
+      <title>HTML Table Colspan/Rowspan</title>
+   </head>
+	
+   <body>
       <table border = "1">
          <tr>
             <th>Column 1</th>
@@ -17,3 +25,6 @@
             <td colspan = "3">Row 3 Cell 1</td>
          </tr>
       </table>
+   </body>
+	
+</html>
