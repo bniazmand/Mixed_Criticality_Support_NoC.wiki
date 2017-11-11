@@ -48,19 +48,19 @@
          </tr>
          <tr>
             <td>Scalability</td>
+            <td>+</td>
+            <td>+</td>
+            <td>+</td>
             <td>-</td>
-            <td>-</td>
-            <td>-</td>
-            <td>-</td>
-            <td>-</td>
+            <td>- (If using Routing Tables)</td>
          </tr>
          <tr>
             <td>Non-Minimal Path Support</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
-            <td>-</td>
-            <td>-</td>
+            <td>+</td>
+            <td>+</td>
          </tr>
          <tr>
             <td>Requires Routing Logic Modification</td>
