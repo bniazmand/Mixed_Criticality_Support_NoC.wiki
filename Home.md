@@ -64,11 +64,11 @@
          </tr>
          <tr>
             <td>Requires Routing Logic Modification</td>
-            <td>-</td>
-            <td>-</td>
-            <td>-</td>
-            <td>-</td>
-            <td>-</td>
+            <td>Not Applicable</td>
+            <td>NO</td>
+            <td>YES</td>
+            <td>NO</td>
+            <td>YES (MUXes for Bypass)</td>
          </tr>
       </table>
    </body>
