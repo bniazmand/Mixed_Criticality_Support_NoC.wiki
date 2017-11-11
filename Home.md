@@ -1,13 +1,17 @@
-<TABLE BORDER>
-     <TR>
-         <TD>Item 1</TD>
-         <TD>Item 1</TD>
-         <TD COLSPAN=2>Item 2</TD>
-    </TR>
-    <TR>
-         <TD>Item 3</TD>
-         <TD>Item 3</TD>
-         <TD>Item 4</TD>
-         <TD>Item 5</TD>
-    </TR>
-</TABLE>
+<table>
+  <tr>
+    <th>Month</th>
+    <th>Savings</th>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+  <tr>
+    <td>February</td>
+    <td>$80</td>
+  </tr>
+  <tr>
+    <td colspan="2">Sum: $180</td>
+  </tr>
+</table>
