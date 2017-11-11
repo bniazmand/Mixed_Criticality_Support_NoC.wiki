@@ -1,8 +1,4 @@
-[[Table:president]]
-||
-| Name
-| Bill Clinton
-||
-| Musical instrument
-| saxophone
-||
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
