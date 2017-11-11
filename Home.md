@@ -1,3 +1,9 @@
+$(document).ready(function() {
+    $('#example').DataTable( {
+        "order": [[ 3, "desc" ]]
+    } );
+} );
+
 <table id="example" class="display" cellspacing="0" width="100%">
         <thead>
             <tr>
