@@ -14,7 +14,7 @@
             <th>Routing Table</th>
             <th>Routers with Bypass</th>
          </tr>
-         <tr>
+         <tr rowspan = "2">
             <td>Isolation Guarantee</td>
             <td>-</td>
             <td>+</td>
