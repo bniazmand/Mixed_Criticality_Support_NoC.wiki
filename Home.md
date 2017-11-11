@@ -15,7 +15,7 @@
             <th>Routers with Bypass</th>
          </tr>
          <tr>
-            <td rowspan = "2">Row 1 Cell 1</td>
+            <td rowspan = "2">Isolation Guarantee</td>
             <td>Row 1 Cell 2</td>
             <td>Row 1 Cell 3</td>
          </tr>
