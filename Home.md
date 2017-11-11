@@ -7,9 +7,12 @@
    <body>
       <table border = "1">
          <tr>
-            <th>Column 1</th>
-            <th>Column 2</th>
-            <th>Column 3</th>
+            <th> </th>
+            <th>Baseline LBDR</th>
+            <th>LBDR - Separate Regions</th>
+            <th>Extended LBDR (20 routing bits)</th>
+            <th>Routing Table</th>
+            <th>Routers with Bypass</th>
          </tr>
          <tr>
             <td rowspan = "2">Row 1 Cell 1</td>
