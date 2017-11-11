@@ -15,8 +15,8 @@
             <th>Routers with Bypass</th>
          </tr>
          <tr>
-            <td>Isolation Guarantee</td>
-            <td>-</td>
+            <td><center> Isolation Guarantee </center></td>
+            <td><center> - </center></td>
             <td>+</td>
             <td>+</td>
             <td>+</td>
